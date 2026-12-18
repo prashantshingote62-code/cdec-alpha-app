@@ -2,7 +2,7 @@
 
 aws_region  = "us-east-1"
 environment = "dev"
-application = "cdec-alpha-cbzpb3738"
+application = "cdec-alpha-cbzpb"
 
 acm_certificate_arn = "arn:aws:acm:us-east-1:479592483313:certificate/145c4a78-dfdc-4e8c-871c-b5e1ea394963"
 
